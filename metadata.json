@@ -1,0 +1,6 @@
+{
+  "name": "Privacy Lens",
+  "description": "An AI-powered application that analyzes social media usage behavior, evaluates addiction levels, and assesses privacy risks using behavioral data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
